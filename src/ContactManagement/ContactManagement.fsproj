@@ -1,0 +1,32 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <LangVersion>latest</LangVersion>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Domain Layer -->
+    <Compile Include="Domain/Contact.fs" />
+    <Compile Include="Domain/ContactValidation.fs" />
+    
+    <!-- Application Layer -->
+    <Compile Include="Application/ContactStore.fs" />
+    <Compile Include="Application/Features/AddContact.fs" />
+    <Compile Include="Application/Features/SearchByName.fs" />
+    <Compile Include="Application/Features/SearchByPhone.fs" />
+    <Compile Include="Application/Features/UpdateContact.fs" />
+    <Compile Include="Application/Features/DeleteContact.fs" />
+    
+    <!-- Presentation Layer -->
+    <Compile Include="UI/MainForm.fs" />
+    <Compile Include="UI/MainFormHandlers.fs" />
+
+    
+    <!-- Entry Point (must be last) -->
+    <Compile Include="Program.fs" />
+  </ItemGroup>
+
+</Project>
