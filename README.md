@@ -8,14 +8,14 @@ A program to manage a list of contacts, including adding, searching, updating, a
 
 ## Required Features
 
-| Feature              | Status                  |
-| -------------------- | ----------------------- |
-| Add new contacts     | Implemented by Member 2 |
-| Search by name       | Implemented by Member 3 |
-| Search by phone      | Implemented by Member 4 |
-| Edit contact details | Implemented by Member 5 |
-| Delete contacts      | Implemented by Member 6 |
-| Windows Forms UI     | Implemented by Member 7 |
+| Feature              |
+| -------------------- |
+| Add new contacts     |
+| Search by name       |
+| Search by phone      |
+| Edit contact details |
+| Delete contacts      |
+| Windows Forms UI     |
 
 ## Technologies
 
