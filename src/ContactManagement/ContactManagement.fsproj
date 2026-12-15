@@ -22,6 +22,8 @@
     
     <!-- Presentation Layer -->
     <Compile Include="UI/MainForm.fs" />
+    <Compile Include="UI/MainFormHandlers.fs" />
+
     
     <!-- Entry Point (must be last) -->
     <Compile Include="Program.fs" />
